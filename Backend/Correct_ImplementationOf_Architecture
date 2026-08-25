@@ -1,0 +1,51 @@
+Backend/
+├── src/
+│   ├── config/
+│   │   ├── database.js
+│   │   └── environment.js
+│   │
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Organization.js
+│   │   ├── Need.js
+│   │   ├── Gift.js
+│   │   ├── Donation.js
+│   │   ├── ImpactStory.js
+│   │   └── Verification.js
+│   │
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── organizationController.js
+│   │   ├── needController.js
+│   │   ├── giftController.js
+│   │   ├── donationController.js
+│   │   └── impactController.js
+│   │
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── organizationRoutes.js
+│   │   ├── needRoutes.js
+│   │   ├── giftRoutes.js
+│   │   ├── donationRoutes.js
+│   │   └── impactRoutes.js
+│   │
+│   ├── middleware/
+│   │   ├── authenticate.js
+│   │   ├── authorize.js
+│   │   ├── validation.js
+│   │   └── errorHandler.js
+│   │
+│   ├── services/
+│   │   ├── matchingService.js
+│   │   ├── verificationService.js
+│   │   ├── paymentService.js
+│   │   └── notificationService.js
+│   │
+│   ├── workers/
+│   │   ├── matchingWorker.js
+│   │   └── notificationWorker.js
+│   │
+│   └── index.js
+│
+├── package.json
+└── .env
